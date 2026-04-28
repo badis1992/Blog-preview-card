@@ -28,6 +28,7 @@ body {
     height: 499px;
     background-color: var(--White);
     padding: 1rem;
+    border: solid 2px black;
     border-radius: 20px;
     box-shadow: 10px 10px ;
 }
@@ -70,7 +71,7 @@ h1{
     width: 30px;
     margin-right: 20px;
 }
-.avatar h3{
+.avatar h2{
     font-size: 1rem;
     font-weight: bold;
     
